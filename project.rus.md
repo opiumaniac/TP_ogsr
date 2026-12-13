@@ -3,19 +3,18 @@ True Path
 :::
 
 ::: card-image
-![Карточка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/Secret_Trails.png)
+![Карточка](https://raw.githubusercontent.com/opiumaniac/TP_ogsr/refs/heads/main/screenshots/1.jpg)
 :::
 
 ::: cover
-![Обложка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/Secret_Trails.png)
+![Обложка](https://raw.githubusercontent.com/opiumaniac/TP_ogsr/refs/heads/main/screenshots/1.jpg)
 :::
 
 ::: screenshots
-![Скриншот 1](https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/1.png)
-![Скриншот 2](https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/2.png)
-![Скриншот 3](https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/3.png)
-![Скриншот 4](https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/4.png)
-![Скриншот 5](https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/5.png)
+![Скриншот 1](https://raw.githubusercontent.com/opiumaniac/TP_ogsr/refs/heads/main/screenshots/1.jpg)
+![Скриншот 2](https://raw.githubusercontent.com/opiumaniac/TP_ogsr/refs/heads/main/screenshots/2.jpg)
+![Скриншот 3](https://raw.githubusercontent.com/opiumaniac/TP_ogsr/refs/heads/main/screenshots/4.jpg)
+![Скриншот 4](https://raw.githubusercontent.com/opiumaniac/TP_ogsr/refs/heads/main/screenshots/5.jpg)
 :::
 
 ::: buttons
@@ -26,10 +25,13 @@ True Path
 <span style="color: #f0a25b;">**Платформа**</span> · OGSR Engine  
 <span style="color: #f0a25b;">**Языки**</span> · Русский, Украинский, Английский
 
-**True Path** — Адаптация мода Истинный Путь 2.1 на OGSR Engine, улучшающий графическую и техническую часть игры. 
+**True Path** — Адаптация мода Истинный Путь 2.1 на OGSR Engine, улучшающий графическую и техническую часть оригинальной модификации. 
 
 > [!TIP]
-> Для первого запуска загляните в раздел «Установка и запуск». (Модификация находится в стадии ОБТ!).
+> Для первого запуска загляните в раздел «Установка и запуск».
+
+> [!WARNING]
+> Модификация находится в стадии ОБТ. По вопросам багов/вылетов писать в ДС сервере мода. 
 
 <details>
 <summary>Что изменилось</summary>
